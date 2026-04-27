@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BD - Restaurant</title>
+    <!-- Link CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- Header -->
+        <header class="header">
+            <div class="container px-0">
+                <!-- Slider -->
+                <div id="carouselExampleCaptions" class="carousel slide">
+                    <!-- Logo header -->
+                    <div class="logo-header"> <img src="./img/logo.png" alt=""></div>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <!-- SLider 1 -->
+                        <div class="carousel-item active">
+                            <div class="img-wrapper">
+                                <img src="./img/slider-1.jpg" class="d-block w-100" alt="...">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="slider-info">
+                                <h1>Nice Space</h1>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                                <div class="learn-more"><a href="">Learn More</a></div>
+                            </div>
+                        </div>
+                        <!-- Slider 2 -->
+                        <div class="carousel-item">
+                            <div class="img-wrapper">
+                                <img src="./img/slider-2.jpg" class="d-block w-100" alt="...">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="slider-info">
+                                <h1>Comfortable Dining Room</h1>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                                <div class="learn-more"><a href="">Learn More</a></div>
+                            </div>
+                        </div>
+                        <!-- Slider 3 -->
+                        <div class="carousel-item">
+                            <div class="img-wrapper">
+                                <img src="./img/slider-3.jpg" class="d-block w-100" alt="...">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="slider-info">
+                                <h1>Local Fresh Cuisine</h1>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                                <div class="learn-more"><a href="">Learn More</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Close button -->
+        <button class="menu-close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <!-- Open button -->
+        <button class="menu-open-btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Nav Menu Bar -->
+        <nav class="menu-section">
+            <div class="container">
+                <ul class="menu-header">
+                    <li class="current-item"><a href="#">Home</a></li>
+                    <li><a href="#about-us">About</a></li>
+                    <li><a href="#food-menu">Menu</a></li>
+                    <li><a href="#reservation">Online Order</a></li>
+                    <li><a href="">Pages <i class="fa-solid fa-angle-down"></i></a></li>
+                    <li><a href="#contact-us">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Main -->
+        <main>
+            <!-- About us -->
+            <section class="About-us" id="about-us">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img class="about-us-img" src="./img/about-us.jpg" alt="">
+                        </div>
+                        <div class="col-md-8">
+                            <h1 class="large-heading mobile-center">About us</h1>
+                            <div class="social-contact d-flex">
+                                <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href=""><i class="fa-brands fa-pinterest"></i></a>
+                                <a href=""><i class="fa-brands fa-google-plus"></i></a>
+                            </div>
+                            <p class="content mobile-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                                Aliquam
+                                convallis
+                                quam
+                                sed
+                                tincidunt accumsan. Aliquam at tincidunt tortor, ac porta turpis. Curabitur lacinia
+                                venenatis
+                                semper.
+                            </p>
+                            <p class="content mobile-center">
+                                Aliquam ut nibh ut lacus posuere facilisis. Vestibulum ullamcorper arcu et bibendum
+                                ultrices.
+                                Suspendisse rutrum turpis vitae.
+                            </p>
+                            <div class="features-facilities mt-5">
+                                <div class="features">
+                                    <p class="heading mobile-center">Our Features</p>
+                                    <p class="content mobile-center">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                        elit. Nam
+                                        dignissim mi
+                                        arcu, ut tristique dui eleifend a. Vivamus ac nulla metus. Vestibulum sit amet
+                                        quam
+                                        tincidunt.</p>
+                                </div>
+                                <div class="facilities">
+                                    <p class="heading mobile-center">Our Facilities</p>
+                                    <p class="content mobile-center">Lorem ipsum dolor sit amet, consectetur adipiscing
+                                        elit. Nam
+                                        dignissim mi
+                                        arcu, ut tristique dui eleifend a. Vivamus ac nulla metus. Vestibulum sit amet
+                                        quam
+                                        tincidunt.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reservation -->
+            <section class="reservation" id="reservation">
+                <div class="container">
+                    <div class="large-heading text-center">Reservation</div>
+                    <div class="reservation-inpGroup">
+                        <div class="dateInp inp">
+                            <input type="text" placeholder="Date" id="date">
+                            <label for="date"><i class="fa-regular fa-calendar-days"></i></label>
+                        </div>
+                        <div class="timeInp inp">
+                            <input type="text" placeholder="Time" id="time">
+                            <label for="time"><i class="fa-regular fa-calendar-days"></i></label>
+                        </div>
+                        <div class="partySizeInp inp"><input type="number" placeholder="Party Size">
+                        </div>
+                        <div class="bookBtn btn"><a href="">Book Now</a></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Delicious Food Menu -->
+            <section class="food-menu" id="food-menu">
+                <div class="container">
+                    <h1 class="large-heading text-center">Delicious Food Menu</h1>
+
+                    <div class="row">
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-1.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Lorem ipsum</p>
+                                <p> $20.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-2.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Curabitur Commodo</p>
+                                <p> $10.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-3.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Proin Tortor</p>
+                                <p> $12.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-4.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Aliquam Erat</p>
+                                <p> $8.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-5.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Curabitur Arcu Massa</p>
+                                <p> $18.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-6.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Vestibulum Fringilla</p>
+                                <p> $15.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""> <img src="./img/menu-7.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Ullamcorper Facilisis</p>
+                                <p> $10.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                        <!-- Food Item -->
+                        <div class="col-md-3 food-item">
+                            <a href=""><img src="./img/menu-8.jpg" alt=""></a>
+                            <div class="item-content">
+                                <p class="heading">Integer Ullamcorper</p>
+                                <p> $22.00 / Person</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <div class="orderBtn btn"> <a href="">Order Now</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cheff -->
+            <section class="chef">
+                <div class="container">
+                    <h1 class="large-heading text-center">Meet Our Chef</h1>
+                    <div class="row">
+                        <!-- Chef Item -->
+                        <div class="col-md-3">
+                            <a href=""><img src="./img/team-1.jpg" alt=""></a>
+                            <div class="chef-info text-center">
+                                <a href="#">
+                                    <p class="heading">Don Dennis</p>
+                                </a>
+                                <p>Assistant Chef</p>
+                                <div class="social-contact d-inline-flex">
+                                    <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href=""><i class="fa-brands fa-google-plus"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Chef Item -->
+                        <div class="col-md-3">
+                            <a href=""><img src="./img/team-2.jpg" alt=""></a>
+                            <div class="chef-info text-center">
+                                <a href="#">
+                                    <p class="heading">Mary Tejeda</p>
+                                </a>
+                                <p>Assistant Chef</p>
+                                <div class="social-contact d-inline-flex">
+                                    <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href=""><i class="fa-brands fa-google-plus"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Chef Item -->
+                        <div class="col-md-3">
+                            <a href=""><img src="./img/team-3.jpg" alt=""></a>
+                            <div class="chef-info text-center">
+                                <a href="#">
+                                    <p class="heading">Scott Williams</p>
+                                </a>
+                                <p>Assistant Chef</p>
+                                <div class="social-contact d-inline-flex">
+                                    <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href=""><i class="fa-brands fa-google-plus"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Chef Item -->
+                        <div class="col-md-3">
+                            <a href=""><img src="./img/team-4.jpg" alt=""></a href="">
+                            <div class="chef-info text-center">
+                                <a href="#">
+                                    <p class="heading">Mary Hall</p>
+                                </a>
+                                <p>Assistant Chef</p>
+                                <div class="social-contact d-inline-flex">
+                                    <a href=""> <i class="fa-brands fa-twitter"></i></a>
+                                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                                    <a href=""><i class="fa-brands fa-google-plus"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Food Lover -->
+            <section class="our-food-lover">
+                <div class="container px-0">
+                    <h1 class="large-heading text-center">Our Food Lover</h1>
+                    <div id="testimonialCarousel" class="carousel slide mx-0" data-bs-ride="carousel">
+
+                        <!-- slides -->
+                        <div class="carousel-inner">
+                            <!-- Item -->
+                            <div class="carousel-item active">
+                                <div class="row justify-content-center gx-5">
+                                    <div class="col-md-3 mobile-center">
+                                        <a href="#">
+                                            <img src="./img/testimonial-1.jpg" class="img-fluid rounded">
+                                        </a>
+                                    </div>
+                                    <div class="col-md-6 food-lover-info mobile-center">
+                                        <a href="#">
+                                            <p class="heading">Jamie D. Boyd</p>
+                                        </a>
+                                        <p class="occupation"><b>Oral Radiologist</b></p>
+                                        <p class="comment"><i class="fa-solid fa-quote-left quote"></i>Commodo sed
+                                            hendrerit
+                                            id, posuere
+                                            tempus odio. Phasellus vel
+                                            leo aliquam,
+                                            interdum massa quis, aliquam sapien. Aliquam erat volutpat. Etiam nec
+                                            feugiat libero. Phasellus in ipsum nunc.<i
+                                                class="fa-solid fa-quote-right quote"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Item -->
+                            <div class="carousel-item">
+                                <div class="row justify-content-center gx-5">
+                                    <div class="col-md-3">
+                                        <a href="#"><img src="./img/testimonial-2.jpg" class="img-fluid rounded"></a>
+                                    </div>
+                                    <div class="col-md-6 food-lover-info">
+                                        <a href="#">
+                                            <p class="heading">Albert J. Cerrato</p>
+                                        </a>
+                                        <p class="occupation"><b>Craft Artist</b></p>
+                                        <p class="comment"><i class="fa-solid fa-quote-left quote"></i>Proin ut dui
+                                            dictum ligula condimentum cursus. Ut orci arcu, commodo sed hendrerit id,
+                                            posuere tempus odio. Phasellus vel leo aliquam, interdum massa quis, aliquam
+                                            sapien. Aliquam erat volutpat .<i class="fa-solid fa-quote-right quote"></i>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Item -->
+                            <div class="carousel-item">
+                                <div class="row justify-content-center gx-5">
+                                    <div class="col-md-3">
+                                        <a href="#"> <img src="./img/testimonial-3.jpg" class="img-fluid rounded"></a>
+                                    </div>
+                                    <div class="col-md-6 food-lover-info">
+                                        <a href="#">
+                                            <p class="heading">Theresa R. Wood</p>
+                                        </a>
+                                        <p class="occupation"><b>Prepress Technician</b></p>
+                                        <p class="comment"><i class="fa-solid fa-quote-left quote"></i>Dictum ligula
+                                            condimentum cursus commodo sed hendrerit id, posuere tempus odio. Phasellus
+                                            vel leo aliquam, interdum massa quis, aliquam sapien. Aliquam erat volutpat.
+                                            Etiam nec ultricies semper risus.<i
+                                                class="fa-solid fa-quote-right quote"></i></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- dots -->
+                        <div class="carousel-indicators food-lover-dots">
+                            <button data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                            <button data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact us -->
+            <section class="contact-us" id="contact-us">
+                <h1 class="large-heading text-center">Contact Us</h1>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 left-part">
+                            <div class="contact-wrapper">
+                                <p class="contact-heading">Opening Hours</p>
+                                <div class="schedule">
+                                    <p>Monday-Friday: 7am to 12am</p>
+                                    <p> Saturday: 5pm to 12am</p>
+                                    <p>Sunday: 9am to 12am</p>
+                                </div>
+                                <hr>
+                                <p class="contact-heading">Contact Info</p>
+                                <div class="contact-info">
+                                    <p>4137 State Street, CA, USA</p>
+                                    <p>+1-234-567-8900</p>
+                                    <p>info@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Form -->
+                        <div class="col-md-6 right-part">
+                            <form action="">
+                                <div class="row">
+                                    <div class="col-md-6 "><input class="contact-inp" type="text"
+                                            placeholder="Your Name" required></div>
+                                    <div class="col-md-6"><input class="contact-inp" type="email"
+                                            placeholder="Your Email" required></div>
+                                </div>
+                                <input class="contact-inp d-block mt-4" type="text" placeholder="Subject" required>
+                                <textarea class="mt-3" name="" id="">Message</textarea>
+                                <button class="btn mt-3">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="row footer-heading text-center">
+                    <div class="heading">Need Reservations? Call Us 24/7 <span>at +1-234-567-8900</span></div>
+                </div>
+                <div class="row footer-ending">
+                    <div class="col-md-6">
+                        <div class="mb-2">© Copyright <span class="emphasize">Your Site Name</span>. All Rights Reserved
+                        </div>
+                        <div>Template By <span class="emphasize">CSW 304</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-2">Get Latest Food Information</div>
+                        <div class="submit-email">
+                            <input type="text" placeholder="Enter Your Email">
+                            <button>Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Go to top button -->
+        <button class="to-top-btn"><i class="fa-solid fa-angle-up"></i></button>
+    </div>
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        // Go-to-top Button 
+        const btn = document.querySelector(".to-top-btn");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 500 && window.innerWidth > 768) {
+                btn.style.display = "inline-flex";
+            } else {
+                btn.style.display = "none";
+            }
+        });
+
+        btn.onclick = () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        };
+
+        // Menu Bar Toggle
+        const openBtn = document.querySelector('.menu-open-btn');
+        const closeBtn = document.querySelector('.menu-close-btn');
+        const menuSection = document.querySelector('.menu-section');
+
+        openBtn.addEventListener('click', () => {
+            menuSection.classList.add('active');
+            closeBtn.classList.add('active');
+            openBtn.classList.add('active');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            menuSection.classList.remove('active');
+            closeBtn.classList.remove('active');
+            openBtn.classList.remove('active');
+        });
+
+    </script>
+</body>
+
+</html>

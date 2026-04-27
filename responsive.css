@@ -1,0 +1,213 @@
+@media (max-width: 768px) {
+    .to-top-btn {
+        display: none;
+    }
+
+    /* ================= Header ============= */
+    .img-wrapper {
+        width: 100%;
+        height: 700px;
+        overflow: hidden;
+    }
+
+    header {
+        margin-bottom: 150px;
+    }
+
+    /* ================== Slider =============== */
+
+    header img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .logo-header img {
+        height: 100px;
+        width: auto;
+    }
+
+    .slider-info>h1 {
+        font-size: 30px;
+    }
+
+    .slider-info p {
+        text-align: center;
+    }
+
+    .slider-info :is(p, div>a) {
+        font-size: 16px;
+        margin-bottom: 50px;
+    }
+
+    .learn-more a {
+        font-size: 16px;
+        border: 2px solid var(--primarycolor);
+        border-radius: 20px;
+        padding: 5px 20px;
+    }
+
+    /* ============= Menu Mobile ================ */
+    .menu-section {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        z-index: 10;
+        width: 100%;
+        margin: 0;
+        display: none;
+    }
+
+    .menu-section .container {
+        padding: 0;
+        background-color: rgba(0, 0, 0, 0.3);
+        border-bottom: none;
+        height: 100%;
+    }
+
+    .current-item a {
+        background-color: transparent;
+        color: white !important;
+    }
+
+    .menu-header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        flex-direction: column;
+        background-color: #000;
+        width: 50%;
+        row-gap: 10px;
+        padding-left: 10px;
+    }
+
+    .menu-header li a {
+        color: white;
+    }
+
+    .menu-close-btn,
+    .menu-open-btn {
+        position: fixed;
+        top: 10px;
+        right: 15px;
+        border-radius: 50%;
+        background-color: #005F00;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        border: none;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+        z-index: 999;
+    }
+
+    .menu-open-btn {
+        display: flex;
+    }
+
+    .menu-close-btn {
+        display: none;
+    }
+
+    .menu-section.active {
+        left: 0;
+        display: block;
+    }
+
+    .menu-close-btn.active {
+        display: flex;
+    }
+
+    .menu-open-btn.active {
+        display: none;
+    }
+
+    /* ============== About Us ============== */
+    .mobile-center {
+        text-align: center !important;
+    }
+
+    .social-contact {
+        justify-content: center;
+    }
+
+    .features-facilities {
+        flex-direction: column;
+    }
+
+    .features,
+    .facilities {
+        padding: 20px 30px;
+    }
+
+    /* ================= Reservation ============= */
+    .reservation {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        background-color: #FFF7CC;
+    }
+
+    .reservation-inpGroup {
+        flex-direction: column;
+    }
+
+    .reservation .bookBtn,
+    .reservation .inp input {
+        width: 100%;
+    }
+
+    .partySizeInp,
+    .bookBtn {
+        min-height: 49.2px;
+    }
+
+    /* ============= Chef ===================== */
+    .chef .container .row {
+        row-gap: 20px;
+    }
+
+    .chef .container {
+        padding-bottom: 50px;
+    }
+
+    /* ============= Our Food Lover ============= */
+    .our-food-lover {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        background-color: #FFF7CC;
+    }
+
+    .our-food-lover img {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .food-lover-info p {
+        text-align: center;
+    }
+
+    /* ================ Contact Us ============== */
+    .contact-us .row {
+        row-gap: 30px;
+    }
+
+    .left-part p {
+        text-align: center;
+    }
+
+    .contact-us .btn {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* =================== Footer ============== */
+    .footer-heading span {
+        display: block;
+    }
+
+
+}
